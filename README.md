@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm SomCyber 👋
 
-<!--
-**SomCyber/SomCyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub!
 
-Here are some ideas to get you started:
+I'm an aspiring cybersecurity professional currently building my knowledge and practical skills in cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+- 🎓 BSc Geology graduate from Federal University Oye-Ekiti (FUOYE).
+- 🔐 Cybersecurity student at AppClick ICT Academy.
+- 🌐 Interested in Network Security and Web Application Security.
+- 🛠️ Learning through hands-on labs, practical exercises and projects.
+- 📚 Documenting my cybersecurity journey, progress and discoveries.
+
+### 🧰 Technologies & Tools
+- Cisco Packet Tracer
+- Linux / Kali Linux
+- Wireshark
+- Nmap
+- Burp Suite
+
+### 🎯 Current Goals
+- Strengthen my networking and cybersecurity fundamentals.
+- Develop practical penetration testing and defensive security skills.
+- Build and document cybersecurity projects.
+- Connect and collaborate with the cybersecurity community.
+
+### 🤝 Let's Connect
+Always open to learning, sharing knowledge and connecting with fellow cybersecurity enthusiasts.
+
+*Learning. Building. Securing.* 🚀
